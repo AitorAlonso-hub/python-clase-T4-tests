@@ -4,7 +4,7 @@ import pytest
 # Siempre empezar los def con test_ para que se reconozca como test
 # cd hacia la carpeta donde esta test_ejemplo.py (cd Clase\Explicaciones_clase\09122026)
 # python -m pytest test_ejemplo.py
-# pytest -v .\test_ejemplo.py
+
 
 # 1. CASOS NORMALES (Las 9 combinaciones: 3 compañías x 3 monedas)
 # --- NVDA ---

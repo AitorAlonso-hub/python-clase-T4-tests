@@ -24,6 +24,7 @@ def test_acciones(compania, acciones, moneda, resultado_esperado):
     resultado_obtenido = convertir_acciones(compania, acciones, moneda)
     assert resultado_obtenido == resultado_esperado
 
+# 3. CASOS DE ERROR
 # Aqui hay que tener 6 casos de prueba
 # provoca los errores
 @pytest.mark.parametrize("compania, acciones, moneda, error, mensaje", [

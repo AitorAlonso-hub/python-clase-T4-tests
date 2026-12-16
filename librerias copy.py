@@ -6,6 +6,7 @@ def sumatorio(numero : int) -> int:
         sumatorio += i
     return sumatorio
 
+
 # Funcion de practica31.py
 # Cadena caracteres compania_acciones
 NVDA = 156.20
